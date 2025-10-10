@@ -1,0 +1,27 @@
+Year,Category,Subcategory,Amount_R’000,Prev_Year_R’000,Change_R’000,Indicator_Type,Notes
+2023,Receivables,Exchange transactions,5123,4293.0,830.0,Asset,Slight increase due to prepaid expenses
+2023,Receivables,Non-exchange transactions,76461,209217.0,-132756.0,Asset,Significant decline in grant receivables
+2023,Cash & Cash Equivalents,Total cash,44184,296326.0,-252142.0,Asset,Decline after project disbursements
+2023,"Property, Plant & Equipment",Carrying value,41969,36175.0,5794.0,Asset,Increase due to computer and furniture additions
+2023,Intangible Assets,Carrying value,23959,23433.0,526.0,Asset,Software under development increased
+2023,Loans Receivable,Total loans,384274,384274.0,0.0,Asset,"Legacy loan book maintained, but written off"
+2023,Loans Receivable,Allowance for impairment,11275,56665.0,-45390.0,Liability,Final write-off of loan-based financing
+2023,Finance Lease,Total liability,617,1250.0,-633.0,Liability,Lease obligations reduced
+2023,Trade Payables,Total,56421,50298.0,6123.0,Liability,Increased accruals
+2023,Employee Provisions,Total,16807,17835.0,-1028.0,Liability,Slight decrease
+2023,Financial Instruments,Total capital allocation (grant),681265,900962.0,-219697.0,Income,Lower government grant allocation
+2023,Interest Income,Total,17048,5823.0,11225.0,Income,Increased cash interest earnings
+2023,Other Income,Total,385,1168.0,-783.0,Income,Drop in project management fees
+2023,Donor Funding,Total,113595,50261.0,63334.0,Income,Major growth in donor partnerships
+2023,Grant Disbursements,Total,89085,93703.0,-4618.0,Expense,Slight decline in grants to individuals
+2023,Project Disbursements,Total,794380,232257.0,562123.0,Expense,Sharp increase due to PYEI (Presidential Youth Employment Initiative)
+2023,Operating Expenses,Total,193355,151795.0,41560.0,Expense,Increase in travel and staff costs
+2023,Employee Costs,Total,210437,199913.0,10524.0,Expense,Increased due to new hires
+2023,Auditor’s Fees,Total,6266,6765.0,-499.0,Expense,Slight reduction
+2023,Irregular Expenditure,Total,0,0.0,0.0,Governance,None reported
+2023,Fruitless Expenditure,Total,93,0.0,93.0,Governance,Supplier failure – procurement issue
+2023,Treasury Allocation (Next FY),2023/24 allocation,733000,,,Governance,Future operational guarantee
+2023,Contingency Reserve,Total,4800,,,Governance,Buffer for deficits
+2023,Capital Commitments,Total,18992,24748.0,-5756.0,Commitment,Reduced capital projects
+2023,Contractual Commitments,Total,12525,396100.0,-383575.0,Commitment,Major decrease post-job creation project
+2023,Going Concern,Status,1,1.0,0.0,Governance,Entity remains solvent
